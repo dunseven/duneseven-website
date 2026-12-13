@@ -29,7 +29,7 @@ h1,h2,h3{font-family:var(--serif);font-weight:400;margin:0;letter-spacing:-.005e
 h1{font-size:clamp(2.6rem,6.4vw,5.4rem);line-height:.98}
 h2{font-size:clamp(2rem,4.4vw,3.6rem);line-height:1.02}
 h3{font-size:clamp(1.3rem,2vw,1.7rem);line-height:1.15}
-em{font-style:italic}
+em{font-style:normal}
 .skip{position:absolute;left:-999px;top:0;background:var(--white);padding:.5rem 1rem}
 .skip:focus{left:1rem;top:1rem;z-index:50}
 .eyebrow{font-family:var(--sans);font-size:.7rem;letter-spacing:.34em;text-transform:uppercase;color:var(--mute);display:block}
@@ -157,7 +157,7 @@ em{font-style:italic}
 /* bottom rail: marquee, progress, arrows */
 .rail{position:fixed;left:0;right:0;bottom:0;height:var(--foot);z-index:20;background:var(--ink);color:var(--white);display:flex;align-items:center;gap:1rem;padding-left:var(--gx);padding-right:var(--gr);padding-bottom:env(safe-area-inset-bottom,0px);border-top:1px solid rgba(255,255,255,.08)}
 .marquee{flex:1;overflow:hidden;min-width:0}
-.marquee__track{display:flex;gap:3rem;width:max-content;animation:scroll 60s linear infinite;font-family:var(--serif);font-style:italic;font-size:1rem;color:rgba(255,255,255,.7);white-space:nowrap}
+.marquee__track{display:flex;gap:3rem;width:max-content;animation:scroll 60s linear infinite;font-family:var(--sans);font-style:normal;font-size:.95rem;color:rgba(255,255,255,.75);white-space:nowrap}
 @keyframes scroll{to{transform:translateX(-50%)}}
 .progress{display:flex;gap:.35rem;align-items:center}
 .progress i{display:block;width:1.4rem;height:2px;background:rgba(255,255,255,.25);border-radius:2px;transition:background .2s ease}
@@ -204,3 +204,24 @@ details summary{display:block}
 .inner--centre .stack{width:100%}
 
 .twin--widget img{border-radius:14px;box-shadow:0 20px 40px -18px rgba(0,0,0,.55);margin:.2rem 0}
+
+/* One Dune (v1.3.4) — 13 Dec 2026 */
+.human-sm{font-family:var(--serif);font-size:clamp(1.3rem,2.2vw,1.75rem);line-height:1.2;margin-top:-.2rem}
+details.rd>summary{list-style:none;cursor:pointer}
+details.rd>summary::-webkit-details-marker{display:none}
+details.rd>summary::after{content:"+";float:right;font-family:var(--sans);font-size:1.1rem;opacity:.5;display:none}
+details.rd[open]>summary::after{content:"–"}
+@media(max-width:860px){
+  details.rd>summary::after{display:inline}
+  .rates{grid-template-columns:1fr 1fr}
+  .rates>div:nth-child(2){border-right:0}
+  .rates>div:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .rates .was{display:none}
+  .road>details{border-bottom:1px solid rgba(245,241,237,.22);padding:.9rem 0}
+  .inside{gap:.4rem}
+  .lift{left:-6%;width:112%}
+}
+.twin .tw{width:100%;border-radius:14px;box-shadow:0 18px 36px -18px rgba(0,0,0,.45)}
+@media(max-width:560px){.twins{grid-template-columns:1fr 1fr;gap:.6rem}.twin{padding:.9rem}.twin p{font-size:.95rem}.twin .small{display:none}}
+@media(max-width:560px){.bar{gap:.4rem;padding-left:.8rem;padding-right:.6rem}.mark{font-size:.66rem;letter-spacing:.2em}.icons a{padding:.4rem .22rem}.icons a svg{width:15px;height:15px}.bar .btn--sm{padding:.5rem .7rem;font-size:.7rem}}
+@media(max-width:400px){.mark{font-size:.6rem;letter-spacing:.14em}.icons a{padding:.4rem .16rem}}
