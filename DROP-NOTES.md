@@ -12,3 +12,9 @@ Merge the `one-dune` branch into `main` only after One Dune is released on the A
 1. duneseven.com.au on a phone: every panel opens, Download links go to the right store.
 2. /pricing/: no "Unlimited I'm Stuck" anywhere.
 3. Search Console: request indexing on / and /pricing/.
+
+## Logo (added 16 December 2026)
+- Seven Lines, One Dune replaces the three rings in every icon file (favicon, 64, 180, 192, 512), plus new 48, 96 and maskable 512 sizes.
+- The mark sits beside DUNE SEVEN in the header (onedune-mark-header.svg).
+- After deploy: check the browser tab icon and the header, and request indexing on / in Search Console so Google fetches the new icon.
+- One Dune did not release on 16 December. Update the sitemap dates to the real release day before merging.

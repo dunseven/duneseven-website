@@ -225,3 +225,6 @@ details.rd[open]>summary::after{content:"–"}
 @media(max-width:560px){.twins{grid-template-columns:1fr 1fr;gap:.6rem}.twin{padding:.9rem}.twin p{font-size:.95rem}.twin .small{display:none}}
 @media(max-width:560px){.bar{gap:.4rem;padding-left:.8rem;padding-right:.6rem}.mark{font-size:.66rem;letter-spacing:.2em}.icons a{padding:.4rem .22rem}.icons a svg{width:15px;height:15px}.bar .btn--sm{padding:.5rem .7rem;font-size:.7rem}}
 @media(max-width:400px){.mark{font-size:.6rem;letter-spacing:.14em}.icons a{padding:.4rem .16rem}}
+
+.mark{display:inline-flex;align-items:center;gap:.7rem}.mark img{width:auto;height:20px;flex:none}
+@media(max-width:560px){.mark{gap:.35rem;padding-left:0}.mark img{height:13px}}
