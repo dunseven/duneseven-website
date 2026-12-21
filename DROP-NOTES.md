@@ -1,6 +1,6 @@
-# One Dune (v1.3.4) website drop — goes live Wednesday 16 December 2026
+# One Dune (v1.3.4) website drop — went live Monday 21 December 2026
 
-Merge the `one-dune` branch into `main` only after One Dune is released on the App Store.
+Released to `main` on 21 December 2026, ahead of the App Store release (Google Play already live), on Angela's call.
 
 ## What changed
 - Home: led by Your Low day ("If the mask slips, we got you."), real build 107 screens (Your Low day sheet, Your Low day page in Settings, alarm, Favourite moment, new Repeating routines picker), roadmap Now One Dune / Next Beside / After Family, Pro list matches the paywall (DUN-155), "Reset the day", no italics, contractions, new marquee lines.
