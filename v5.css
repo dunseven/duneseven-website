@@ -239,3 +239,7 @@ details.rd[open]>summary::after{content:"–"}
   .panel--hero .lead{order:5}
   .panel--hero .btns{order:6}
 }
+/* One Dune: the Download pill stays in the top bar on phones */
+@media(max-width:700px){.bar>.btn{display:inline-flex;flex:0 0 auto;white-space:nowrap}}
+@media(max-width:560px){.bar>.btn--sm{padding:.45rem .65rem;font-size:.68rem}}
+@media(max-width:400px){.icons a{padding:.4rem .1rem}.icons a svg{width:14px;height:14px}.bar{gap:.3rem}}
